@@ -2036,6 +2036,36 @@
       "algorithm": "sha256"
     },
     {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.11/actionlint_1.7.11_darwin_amd64.tar.gz",
+      "checksum": "17FFC17FED8F0258EF6AD4AED932D3272464C7EF7D64E1CB0D65AA97C9752107",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.11/actionlint_1.7.11_darwin_arm64.tar.gz",
+      "checksum": "A21BA7366D8329E7223FAEE0ED69EB13DA27FE8ACABB356BB7EB0B7F1E1CB6D8",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.11/actionlint_1.7.11_linux_amd64.tar.gz",
+      "checksum": "900919A84F2229BAC68CA9CD4103EA297ABC35E9689EBB842C6E34A3D1B01B0A",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.11/actionlint_1.7.11_linux_arm64.tar.gz",
+      "checksum": "21BC0DFB57A913FE175298C2A9E906EE630F747CB66D0A934D0D4B69F4EE1235",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.11/actionlint_1.7.11_windows_amd64.zip",
+      "checksum": "5414B7124A91F4B5ABEE62E5C9D84802237734F8D15B9B7032732A32C3EBFFA3",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.11/actionlint_1.7.11_windows_arm64.zip",
+      "checksum": "4900EB60E084604850935705306305F0BB0CA532E07C2B4AE642917142ABA75D",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/rhysd/actionlint/v1.7.4/actionlint_1.7.4_darwin_amd64.tar.gz",
       "checksum": "63A3BA90EE2325AFAD3FF2E64A4D80688C261E6C68BE8E6AB91214637BF936B8",
       "algorithm": "sha256"
@@ -2338,6 +2368,36 @@
     {
       "id": "github_release/github.com/stackrox/kube-linter/v0.7.5/kube-linter_arm64.exe",
       "checksum": "EB77D118950BA3476ABDA910B27CB8F51493E0E514D22F779C97D666026BDED9",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/stackrox/kube-linter/v0.7.6/kube-linter-darwin",
+      "checksum": "E74D7A2B004DA2EAB18C887A1EE6250304441116378713E89F33DD18F9CFD159",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/stackrox/kube-linter/v0.7.6/kube-linter-darwin_arm64",
+      "checksum": "A64BEF3C2207AB20AA9E84817CB25676877AFD63CB3C948D01D131C871E83B61",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/stackrox/kube-linter/v0.7.6/kube-linter-linux",
+      "checksum": "EC00B7A871FE575FDADA7E2E4E1FDB61F75693B76BA978D4C577F82A6BD0AFFA",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/stackrox/kube-linter/v0.7.6/kube-linter-linux_arm64",
+      "checksum": "FA977016EB91D1AF7220AC0E552D956F9845741EFE661EC1FE38864107C42691",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/stackrox/kube-linter/v0.7.6/kube-linter.exe",
+      "checksum": "E714F09F22A36C9C0C62FCB9472A933688C7820957D9956DCF6A01E3FD7B2340",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/stackrox/kube-linter/v0.7.6/kube-linter_arm64.exe",
+      "checksum": "203CE4A73F1F7C22D245677DF92731CC4E94AB7CB593E99937C14D53CC72F72A",
       "algorithm": "sha256"
     },
     {
